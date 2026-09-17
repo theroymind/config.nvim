@@ -1,7 +1,11 @@
-lazy/
-!lua/eroy/lazy/
-*.swp
-*.bak
-*.tmp
-*.un~
-.idea
+tt.*
+.tests
+doc/tags
+debug
+.repro
+foo.*
+*.log
+data
+
+# diverges per project branch
+lazy-lock.json
