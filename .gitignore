@@ -6,6 +6,3 @@ debug
 foo.*
 *.log
 data
-
-# diverges per project branch
-lazy-lock.json
